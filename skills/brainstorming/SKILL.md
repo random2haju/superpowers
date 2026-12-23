@@ -80,8 +80,16 @@ Create a task per item and complete them in order.
 - If it is too large for one spec, decompose into sub-projects: what are the
   independent pieces, how do they relate, what order? Then brainstorm the
   first one normally. Each sub-project gets its own spec → plan → build cycle.
-- Ask questions one at a time. Prefer multiple choice; open-ended is fine.
-  One question per message.
+- Explain findings in the user's own terms. Lead with the effect on their
+  workflow. Include code references when useful to them.
+- Infer obvious defaults from the project and state important assumptions.
+  Ask one question at a time only when the answer changes the design.
+  Explain why it matters and suggest a default when possible.
+- Use explain-before-build for the existing approval step. Show a concrete
+  before-and-after example and recommend a design the user can accept
+  in one reply. Treat that acceptance as approval of the design shown.
+  For a small design that fits in one message, show the whole change.
+  Keep Tier 2 in chat and reserve the written spec for Tier 3.
 - Focus on purpose, constraints, success criteria.
 
 **Exploring approaches (Tier 3):**

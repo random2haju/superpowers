@@ -18,7 +18,7 @@ Choose the lightest tier supported by evidence. File count is a clue. A one-line
 | Tier | Scope | Workflow |
 | --- | --- | --- |
 | T0 | Explain, compare, investigate, review, demonstrate or hand over, even on a complex system. Also an explicit trivial text edit. | Answer or review directly. Give findings first for reviews. Only perform requested edits. |
-| T1 | Clear bounded fix or small existing behavior change | State approach briefly, test and implement inline. Skip design and plan files. |
+| T1 | Clear bounded fix, small behavior change or standalone single-file tool with obvious defaults and no wider impact | State approach briefly, test and implement inline. Skip design and plan files. |
 | T2 | New feature or component within an existing project | Use brainstorming for a short in-chat design, then writing-plans after approval. Implement inline. |
 | T3 | New system, cross-cutting redesign, incompatible shared interface or full process requested | Use brainstorming for a written design, then writing-plans, authorized subagent-driven-development or inline execution, and finishing-a-development-branch. |
 
